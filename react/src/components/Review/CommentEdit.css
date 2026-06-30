@@ -1,0 +1,62 @@
+.comment-edit input,
+.comment-edit textarea {
+  width: 100%;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background-color: #333;
+  color: #fff;
+  margin-bottom: 20px;
+  resize: vertical;
+  font-size: 14px;
+  line-height: 1.5;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.comment-edit label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #ffe400;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.comment-edit label input {
+  width: 90px;
+  margin-bottom: 0;
+}
+
+.comment-edit input:focus,
+.comment-edit textarea:focus {
+  border-color: #ffe400;
+  outline: none;
+  box-shadow: 0 0 5px rgba(255, 228, 0, 0.8);
+}
+
+.comment-edit-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+.comment-edit-actions button {
+  background: none;
+  border: 1px solid #ffe400;
+  color: #ffe400;
+  padding: 10px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+.comment-edit-actions button:hover {
+  background-color: #ffe400;
+  color: #1c1c1c;
+}
+
+.comment-edit-actions button:active {
+  transform: scale(0.95);
+}

@@ -1,0 +1,268 @@
+.auth-page {
+  min-height: calc(100vh - 80px);
+  display: grid;
+  place-items: center;
+  padding: 36px 18px;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(255, 228, 0, 0.14), transparent 28%),
+    linear-gradient(135deg, #101010 0%, #171717 48%, #241616 100%);
+}
+
+.auth-shell {
+  width: min(960px, 100%);
+  display: grid;
+  grid-template-columns: minmax(260px, 0.9fr) minmax(320px, 1fr);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  background: rgba(28, 28, 28, 0.92);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.42);
+}
+
+.auth-panel {
+  min-height: 560px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 18px;
+  padding: 34px;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0.82)),
+    url("../../assets/film-reel.png") center 18% / 210px no-repeat,
+    #151515;
+}
+
+.auth-kicker,
+.form-eyebrow {
+  color: #ffe400;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.auth-panel h1 {
+  max-width: 10ch;
+  color: #fff;
+  font-size: 42px;
+  line-height: 1.02;
+}
+
+.auth-panel p {
+  max-width: 31ch;
+  color: #d6d6d6;
+  line-height: 1.7;
+}
+
+.auth-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.auth-stats span {
+  padding: 8px 10px;
+  border: 1px solid rgba(255, 228, 0, 0.35);
+  border-radius: 6px;
+  color: #ffe400;
+  background: rgba(255, 228, 0, 0.08);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.form-container {
+  width: 100%;
+  padding: 42px;
+  color: white;
+  background: #242424;
+}
+
+.form-header {
+  margin-bottom: 22px;
+}
+
+.form-header h2 {
+  margin: 8px 0 6px;
+  color: #fff;
+  font-size: 30px;
+  line-height: 1.1;
+}
+
+.form-header p {
+  color: #bdbdbd;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.form-toggle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  padding: 5px;
+  margin-bottom: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 7px;
+  background: #191919;
+}
+
+.toggle-btn {
+  min-height: 42px;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 5px;
+  color: #dcdcdc;
+  background: transparent;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 700;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.toggle-btn.active {
+  color: #121212;
+  background-color: #ffe400;
+}
+
+.auth-form {
+  display: grid;
+  gap: 16px;
+}
+
+.field-group {
+  display: grid;
+  gap: 7px;
+  color: #f4f4f4;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.field-group input {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 14px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 6px;
+  background-color: #303030;
+  color: white;
+  font: inherit;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.field-group input::placeholder {
+  color: #8d8d8d;
+}
+
+.field-group input:focus {
+  border-color: #ffe400;
+  outline: none;
+  background-color: #353535;
+  box-shadow: 0 0 0 3px rgba(255, 228, 0, 0.14);
+}
+
+.form-error {
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 122, 122, 0.75);
+  border-radius: 6px;
+  color: #ffd1d1;
+  background: rgba(255, 80, 80, 0.12);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.form-note {
+  color: #cfcfcf;
+  font-size: 13px;
+}
+
+.form-note strong {
+  color: #ffe400;
+}
+
+button.submit-btn {
+  min-height: 50px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 6px;
+  color: #121212;
+  background: #ffe400;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 800;
+  transition: transform 0.2s ease, background-color 0.2s ease, opacity 0.2s ease;
+}
+
+button.submit-btn:hover {
+  background: #fff067;
+  transform: translateY(-1px);
+}
+
+button.submit-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.68;
+  transform: none;
+}
+
+.switch-text {
+  color: #cfcfcf;
+  text-align: center;
+  font-size: 14px;
+}
+
+.switch-text a {
+  color: #ffe400;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.switch-text a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 780px) {
+  .auth-page {
+    align-items: start;
+    padding: 18px;
+  }
+
+  .auth-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-panel {
+    min-height: auto;
+    padding: 28px;
+    background:
+      linear-gradient(rgba(0, 0, 0, 0.44), rgba(0, 0, 0, 0.78)),
+      url("../../assets/film-reel.png") right 20px center / 118px no-repeat,
+      #151515;
+  }
+
+  .auth-panel h1 {
+    max-width: none;
+    font-size: 32px;
+  }
+
+  .auth-panel p {
+    max-width: 46ch;
+  }
+
+  .form-container {
+    padding: 28px;
+  }
+}
+
+@media (max-width: 420px) {
+  .auth-page {
+    padding: 12px;
+  }
+
+  .auth-panel,
+  .form-container {
+    padding: 22px;
+  }
+
+  .form-header h2 {
+    font-size: 26px;
+  }
+}

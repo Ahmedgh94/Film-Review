@@ -1,0 +1,147 @@
+{
+   "movies": [
+    {
+      "id": "1",
+      "title": "Inception",
+      "poster_path": "https://m.media-amazon.com/images/I/91b3Xtjt0IL._UF1000,1000_QL80_.jpg",
+      "overview": "A thief who enters the dreams of others to steal secrets must perform an impossible inception.",
+      "release_date": "2010-07-16",
+      "vote_average": 8.8
+    },
+    {
+      "id": "2",
+      "title": "Interstellar",
+      "poster_path": "https://m.media-amazon.com/images/I/91obuWzA3XL.jpg",
+      "overview": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+      "release_date": "2014-11-07",
+      "vote_average": 8.6
+    },
+    {
+      "id": "3",
+      "title": "The Dark Knight",
+      "poster_path": "https://www.tallengestore.com/cdn/shop/products/02_48ec6181-f9ba-4b4a-921d-b09d09f9163b.jpg?v=1485870132",
+      "overview": "Batman faces the Joker, a criminal mastermind spreading chaos in Gotham.",
+      "release_date": "2008-07-18",
+      "vote_average": 9.0
+    },
+    {
+      "id": "4",
+      "title": "Avatar",
+      "poster_path": "https://m.media-amazon.com/images/I/51IT55UhhLL._AC_UF1000,1000_QL80_.jpg",
+      "overview": "A paraplegic marine on an alien planet becomes torn between following orders and protecting his new home.",
+      "release_date": "2009-12-18",
+      "vote_average": 7.8
+    },
+    {
+      "id": "5",
+      "title": "Titanic",
+      "poster_path": "https://m.media-amazon.com/images/I/71i6L1vZjiL._AC_SL1058_.jpg",
+      "overview": "A love story blossoms aboard the ill-fated RMS Titanic.",
+      "release_date": "1997-12-19",
+      "vote_average": 8.2
+    },
+    {
+      "id": "6",
+      "title": "The Shawshank Redemption",
+      "poster_path": "https://m.media-amazon.com/images/I/51NiGlapXlL._AC_.jpg",
+      "overview": "Two imprisoned men bond over years, finding solace and eventual redemption through acts of decency.",
+      "release_date": "1994-09-23",
+      "vote_average": 9.3
+    },
+    {
+      "id": "7",
+      "title": "The Godfather",
+      "poster_path": "https://m.media-amazon.com/images/M/MV5BNGEwYjgwOGQtYjg5ZS00Njc1LTk2ZGEtM2QwZWQ2NjdhZTE5XkEyXkFqcGc@._V1_.jpg",
+      "overview": "The aging patriarch of an organized crime dynasty transfers control to his reluctant son.",
+      "release_date": "1972-03-24",
+      "vote_average": 9.2
+    },
+    {
+      "id": "8",
+      "title": "Pulp Fiction",
+      "poster_path": "https://m.media-amazon.com/images/I/71c05lTE03L._AC_UF1000,1000_QL80_.jpg",
+      "overview": "The lives of two mob hitmen, a boxer, and a gangster's wife intertwine in tales of violence and redemption.",
+      "release_date": "1994-10-14",
+      "vote_average": 8.9
+    },
+    {
+      "id": "9",
+      "title": "Fight Club",
+      "poster_path": "https://m.media-amazon.com/images/I/81D+KJkO7dL._AC_UF1000,1000_QL80_.jpg",
+      "overview": "An insomniac office worker forms an underground fight club that evolves into something far more.",
+      "release_date": "1999-10-15",
+      "vote_average": 8.8
+    },
+    {
+      "id": "10",
+      "title": "Forrest Gump",
+      "poster_path": "https://m.media-amazon.com/images/I/61JcXG2cK6L._AC_UF1000,1000_QL80_.jpg",
+      "overview": "The life journey of Forrest Gump, a man with a kind heart and low IQ who witnesses key moments in history.",
+      "release_date": "1994-07-06",
+      "vote_average": 8.8
+    },
+    {
+      "id": "11",
+      "title": "Gladiator",
+      "poster_path": "https://m.media-amazon.com/images/I/81QAJJ4pXDL._AC_UF1000,1000_QL80_.jpg",
+      "overview": "A betrayed Roman general fights his way to vengeance against the corrupt emperor who murdered his family.",
+      "release_date": "2000-05-05",
+      "vote_average": 8.5
+    },
+    {
+      "id": "12",
+      "title": "Joker",
+      "poster_path": "https://m.media-amazon.com/images/I/71m9j0QvZ9L._AC_UF1000,1000_QL80_.jpg",
+      "overview": "A failed comedian descends into madness and becomes the criminal mastermind known as the Joker.",
+      "release_date": "2019-10-04",
+      "vote_average": 8.4
+    },
+    {
+      "id": "13",
+      "title": "The Matrix",
+      "poster_path": "https://m.media-amazon.com/images/I/51vpnbwFHrL._AC_.jpg",
+      "overview": "A computer hacker learns the shocking truth about his reality and his role in the war against its controllers.",
+      "release_date": "1999-03-31",
+      "vote_average": 8.7
+    },
+    {
+      "id": "16",
+      "title": "Avengers: Endgame",
+      "poster_path": "https://m.media-amazon.com/images/I/81ExhpBEbHL._AC_UF1000,1000_QL80_.jpg",
+      "overview": "The Avengers assemble once more to reverse the damage caused by Thanos and restore balance to the universe.",
+      "release_date": "2019-04-26",
+      "vote_average": 8.4
+    },
+    {
+      "id": "19",
+      "title": "Dune: Part Two",
+      "poster_path": "https://m.media-amazon.com/images/I/81WZBn8nd2L._AC_UF1000,1000_QL80_.jpg",
+      "overview": "Paul Atreides unites with the Fremen to avenge his family and prevent a terrible future.",
+      "release_date": "2024-03-01",
+      "vote_average": 8.7
+    },
+    {
+      "id": "20",
+      "title": "The Batman",
+      "poster_path": "https://m.media-amazon.com/images/I/81p+xe8cbnL._AC_UF1000,1000_QL80_.jpg",
+      "overview": "Batman uncovers corruption in Gotham while pursuing the Riddler, a sadistic killer targeting the elite.",
+      "release_date": "2022-03-04",
+      "vote_average": 8.2
+    }
+  ],
+  "comments": [],
+  "users": [
+    {
+      "id": "979f",
+      "name": "admin",
+      "email": "admin@admin.com",
+      "password": "1234"
+    },
+    {
+      "id": "290e",
+      "name": "User",
+      "email": "user@user.com",
+      "password": "12345"
+    }
+  ]
+}
